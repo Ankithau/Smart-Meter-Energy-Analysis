@@ -26,7 +26,7 @@ Analyzed UK Smart Meter data to understand household energy consumption and comp
 SQL scripts include data validation, monthly consumption summaries and tariff comparison.
 
 ## Power BI Dashboard
-
+![Smart Meter Dashboard](./Smart_energy_meter.png)
 The dashboard includes:
 
 - Monthly Total Energy Consumption
